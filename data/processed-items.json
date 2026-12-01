@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news015.html",
+      "title": "【Pythonで学ぶデータ分析】一元配置分散分析をベイズ統計で行う ～ 人は他者の意見にどれぐらい引きずられるか？",
+      "processedAt": "2026-12-01T21:42:51.085Z"
+    },
+    {
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/01/news067.html",
+      "title": "日立の「HMAX」新製造ナレッジ基盤、構造化データと生成AI融合し工数約50％削減",
+      "processedAt": "2026-12-01T21:42:51.085Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/01/2000003593/",
+      "title": "AIも歓迎「星新一賞」終了　最終回の応募、3割増の2725編　創設14年で「役割果たした」",
+      "processedAt": "2026-12-01T21:42:51.085Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/01/2000003588/",
+      "title": "Cursorが「Grok Build」にリニューアル　「イチから書き直した」ことで高速化",
+      "processedAt": "2026-12-01T21:42:51.085Z"
+    },
+    {
+      "url": "https://www.publickey1.jp/blog/26/awsamazon_ergoai.html",
+      "title": "［速報］AWS、独自開発のオープンウェイトモデル「Amazon Ergo」公開。ソフトウェア開発やAIエージェント向けに最適化された推論モデル",
+      "processedAt": "2026-12-01T21:42:51.085Z"
+    },
+    {
       "url": "https://gigazine.net/news/20261114-faa-outage-caused-system-crash/",
       "title": "アメリカ全土で航空機の運航が一時停止、原因は通信ネットワーク更新によるシステムダウンか",
       "processedAt": "2026-11-14T10:44:35.272Z"
