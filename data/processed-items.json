@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003723/",
+      "title": "富士通が「フルスクラッチ国産モデル」を開発　性能は「Gemma 4 26B A4Bと同等以上」",
+      "processedAt": "2026-12-04T04:39:11.134Z"
+    },
+    {
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news014.html",
+      "title": "熟練者の知見とAIで検図効率化へ、神奈川機器工業が専用アプリ導入",
+      "processedAt": "2026-12-04T04:39:11.134Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003714/",
+      "title": "OpenAI、AIのアライメントを測る3つの手法を解説　AIがテストを見抜く問題も",
+      "processedAt": "2026-12-04T04:39:11.134Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003713/",
+      "title": "自社データセンターでClaudeやChatGPTを運用可能に　「AWS AI Factories」がサービス拡充へ",
+      "processedAt": "2026-12-04T04:39:11.134Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003712/",
+      "title": "AWSとOpenAIが協力してFDEを展開へ",
+      "processedAt": "2026-12-04T04:39:11.134Z"
+    },
+    {
       "url": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003671/",
       "title": "OpenAI「dots」をPlusプラン全ユーザーが利用可能に",
       "processedAt": "2026-12-03T02:49:18.932Z"
