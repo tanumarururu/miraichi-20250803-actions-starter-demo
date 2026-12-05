@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "url": "https://gigazine.net/news/20261205-crashtral-mistral-crash-dynamics/",
+      "title": "Mistralが車両衝突シミュレーションAI「Crashtral」を発表",
+      "processedAt": "2026-12-05T12:21:50.012Z"
+    },
+    {
+      "url": "https://gigazine.net/news/20261205-synaptics-blocks-vino-driver/",
+      "title": "Synaptics社はオープンソースのDisplayLinkドライバを阻止するために法的脅迫を用いている",
+      "processedAt": "2026-12-05T12:21:50.012Z"
+    },
+    {
+      "url": "https://gigazine.net/news/20261205-bitcoin-drops-on-security-concerns/",
+      "title": "ビットコインの価格が4万ドル台まで下落、「恐怖指数」はFTX破綻直後の水準まで上昇",
+      "processedAt": "2026-12-05T12:21:50.012Z"
+    },
+    {
+      "url": "https://gigazine.net/news/20261205-simdrop/",
+      "title": "無料でFinderのサイドバーに実行中のiOSシミュレーターを表示しファイルをドラッグ＆ドロップで出し入れできる「SimDrop」",
+      "processedAt": "2026-12-05T12:21:50.012Z"
+    },
+    {
+      "url": "https://gigazine.net/news/20261205-rgb-cube/",
+      "title": "RGBで表現できる全1677万7216色を1つの立方体に詰め込んで自由に探索できる「RGB Cube」",
+      "processedAt": "2026-12-05T12:21:50.012Z"
+    },
+    {
       "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003723/",
       "title": "富士通が「フルスクラッチ国産モデル」を開発　性能は「Gemma 4 26B A4Bと同等以上」",
       "processedAt": "2026-12-04T04:39:11.134Z"
@@ -2473,16 +2498,6 @@
     {
       "url": "https://www.itmedia.co.jp/news/article/2608/03/2000000351/",
       "title": "カメラとディスプレイ搭載のAIグラス、「Rokid スマートAIグラス」を試してみた",
-      "processedAt": "2026-08-03T13:12:33.705Z"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/aiplus/article/2608/03/2000000353/",
-      "title": "「Qwen3.8-Max」登場、オープン化は「来週」　一部「Fable 5」「GPT-5.6 Sol」超えの性能うたう",
-      "processedAt": "2026-08-03T13:12:33.705Z"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2608/03/news061.html",
-      "title": "富士通とNECは「AI需要」と「収益」をどう語った？　2026年下半期の見通しを考察",
       "processedAt": "2026-08-03T13:12:33.705Z"
     }
   ]
