@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003788/",
+      "title": "「目を見て話す」卓上AIロボット、国内クラファン開始　表情は1000通り以上、声や性格もユーザー好みに",
+      "processedAt": "2026-12-07T13:56:45.067Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news062.html",
+      "title": "AIエージェントの「マルチベンダー連携」、何が足りない？　ERP最大手SAPの答えは",
+      "processedAt": "2026-12-07T13:56:45.067Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003768/",
+      "title": "国産AI×複数エンジンで“発言裏取りチェッカー”を作ってみた #Sarashina #Haas-ja #PLaMo #LLM-jp",
+      "processedAt": "2026-12-07T13:56:45.067Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003769/",
+      "title": "富士通のフルスクラッチ国産モデルは「蒸留を一切行っていない」　開発者が説明",
+      "processedAt": "2026-12-07T13:56:45.067Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003717/",
+      "title": "AIで時短しても成果が増えない？──韓国1.6万人調査が示したAI効率化の“不都合な真実”",
+      "processedAt": "2026-12-07T13:56:45.067Z"
+    },
+    {
       "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003754/",
       "title": "英MI6長官、AIの「再帰的自己改善」が目前に迫っていると警告　開発企業に3つの要請",
       "processedAt": "2026-12-06T12:19:12.777Z"
@@ -2474,31 +2499,6 @@
       "url": "https://www.itmedia.co.jp/news/article/2608/05/2000000391/",
       "title": "英AI研究所、評価中のAIが実在の開発者を標的に──偽アカウント使い悪意あるコードの承認迫る",
       "processedAt": "2026-08-05T06:05:52.951Z"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/aiplus/article/2608/05/2000000386/",
-      "title": "「フルスクラッチ開発」って何？──LLMを“骨格”と“筋肉”に例えて国産モデルの現在地を整理する",
-      "processedAt": "2026-08-05T06:05:52.951Z"
-    },
-    {
-      "url": "https://gigazine.net/news/20260805-sf-tech-lifeline/",
-      "title": "「あのSFや出来事に何年生で出会ったか」が年表ですぐに分かる「SF・コンピューター技術ライフライン」で自分の人生を振り返ってみた",
-      "processedAt": "2026-08-05T06:05:52.951Z"
-    },
-    {
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2608/04/news040.html",
-      "title": "AI予算の7割を食う「ITインフラ」、中でも予算超過しやすいのは？　医療機関調査",
-      "processedAt": "2026-08-04T06:09:31.098Z"
-    },
-    {
-      "url": "https://kn.itmedia.co.jp/kn/articles/2608/04/news033.html",
-      "title": "塩野義製薬、生成AIの正答率を50→90％に　膨大な機密データをどう最適化した？",
-      "processedAt": "2026-08-04T06:09:31.098Z"
-    },
-    {
-      "url": "https://gigazine.net/news/20260804-meat-allergy-by-ticks/",
-      "title": "マダニ由来の「肉アレルギー」が増加、発症の仕組みや治療法にはなお多くの謎が残る",
-      "processedAt": "2026-08-04T06:09:31.098Z"
     }
   ]
 }
