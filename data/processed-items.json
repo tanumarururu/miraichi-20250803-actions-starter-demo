@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news043.html",
+      "title": "【本当にあった怖AI話】レビューAIが「架空の脆弱性」を捏造、危険な対処策まで推奨――6つの防止プラクティス",
+      "processedAt": "2026-12-10T18:40:39.043Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/business/articles/2612/10/news088.html",
+      "title": "経産省「高市政権はフィジカルAIを一丁目一番地に」　始まる“総力戦”、GENIAC・ノエトラ……最強の「布陣」は？",
+      "processedAt": "2026-12-10T18:40:39.043Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/10/2000003911/",
+      "title": "Google AI Ultra利用枠で「Hermes Agent」「OpenClaw」など使えるように　27年1月9日までの試験提供",
+      "processedAt": "2026-12-10T18:40:39.043Z"
+    },
+    {
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news039.html",
+      "title": "「AIエージェント」を他社はどう生かしている？　全国62事例の「用途＆サービス名」Excelリスト",
+      "processedAt": "2026-12-10T18:40:39.043Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/10/2000003892/",
+      "title": "マルチエージェントツール「Gemini agent」と「minis」がGoogle Workspaceに　法人向け各プランに順次展開",
+      "processedAt": "2026-12-10T18:40:39.043Z"
+    },
+    {
       "url": "https://www.itmedia.co.jp/business/articles/2612/09/news064.html",
       "title": "富士通CTO、国産CPU「モナカ」は「断トツでNo.1」と自信――NVIDIAやArmにも“強気な姿勢”のワケ",
       "processedAt": "2026-12-09T17:08:05.902Z"
@@ -2474,31 +2499,6 @@
       "url": "https://note.com/kawaidesign/n/n80c565f65501",
       "title": "【手順公開】ドナルド・ミラー式、コーチング・コンサルで0から1億円を目指す8ステップ",
       "processedAt": "2026-08-08T04:33:33.736Z"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/news/article/2608/08/2000000460/",
-      "title": "Anthropic、「Fable 5」の生物学の制限を緩和　誤検知によるフォールバックを約85％削減",
-      "processedAt": "2026-08-08T04:33:33.736Z"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/news/article/2608/08/2000000459/",
-      "title": "OpenAI、次期モデル「Astra」の一部開発を停止　「Critical」級サイバー能力の可能性否定できず",
-      "processedAt": "2026-08-08T04:33:33.736Z"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/aiplus/article/2608/07/2000000443/",
-      "title": "PFNの国産LLM「PLaMo 3.0 Prime」、さくらのAI推論基盤で提供開始　利用は申請制",
-      "processedAt": "2026-08-07T05:11:21.720Z"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/business/articles/2608/07/news063.html",
-      "title": "投資の機を逃す「残念な会社がいっぱい」――ソフトバンクG投資の秘訣、“金庫番”が語る",
-      "processedAt": "2026-08-07T05:11:21.721Z"
-    },
-    {
-      "url": "https://gigazine.net/news/20260807-france-bans-spam-call/",
-      "title": "フランスで迷惑な営業電話が原則禁止に、事前同意がないと違法になる",
-      "processedAt": "2026-08-07T05:11:21.721Z"
     }
   ]
 }
