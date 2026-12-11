@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/",
+      "title": "FANZA「成人向けAI画像生成サービス」開始　画風や色調も変更可能",
+      "processedAt": "2026-12-11T19:55:42.057Z"
+    },
+    {
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html",
+      "title": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始　仕事のやり方はどう変わる？",
+      "processedAt": "2026-12-11T19:55:42.057Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959/",
+      "title": "日立とSakana AIがタッグ、「国産AI」産業適用へ　セキュリティとソブリンAIで協業",
+      "processedAt": "2026-12-11T19:55:42.057Z"
+    },
+    {
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news074.html",
+      "title": "TOPPANがAI活用セキュリティ支援を提供、2030年度に10億円売り上げ目指す",
+      "processedAt": "2026-12-11T19:55:42.057Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
+      "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表　YouTubeの字幕も高精度に",
+      "processedAt": "2026-12-11T19:55:42.057Z"
+    },
+    {
       "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news043.html",
       "title": "【本当にあった怖AI話】レビューAIが「架空の脆弱性」を捏造、危険な対処策まで推奨――6つの防止プラクティス",
       "processedAt": "2026-12-10T18:40:39.043Z"
@@ -2474,31 +2499,6 @@
       "url": "https://www.itmedia.co.jp/aiplus/article/2608/09/2000000465/",
       "title": "「Claude Code」、AIが権限確認を代行する「auto mode」がデフォルトに　8月14日から",
       "processedAt": "2026-08-09T04:43:59.605Z"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/aiplus/article/2608/09/2000000466/",
-      "title": "「Claude Code」にセッション同士がメッセージを送り合う機能　macOSとLinuxに",
-      "processedAt": "2026-08-09T04:43:59.605Z"
-    },
-    {
-      "url": "https://gigazine.net/news/20260809-regressive-jpeg/",
-      "title": "アニメーションっぽく画像が動く「レグレッシブJPEG」とは？",
-      "processedAt": "2026-08-09T04:43:59.605Z"
-    },
-    {
-      "url": "https://gigazine.net/news/20260808-unpaywall/",
-      "title": "有料購読が必要な学術論文を見る際に自動的に合法的なオープンアクセス論文を収録したデータベースをチェックして無料で読めるかどうかがわかる「Unpaywall」",
-      "processedAt": "2026-08-08T04:33:33.736Z"
-    },
-    {
-      "url": "https://gigazine.net/news/20260808-suno-start-watermarking-songs/",
-      "title": "AI音楽生成サービス「Suno」がAI生成楽曲に音声透かしを導入すると発表",
-      "processedAt": "2026-08-08T04:33:33.736Z"
-    },
-    {
-      "url": "https://note.com/kawaidesign/n/n80c565f65501",
-      "title": "【手順公開】ドナルド・ミラー式、コーチング・コンサルで0から1億円を目指す8ステップ",
-      "processedAt": "2026-08-08T04:33:33.736Z"
     }
   ]
 }
