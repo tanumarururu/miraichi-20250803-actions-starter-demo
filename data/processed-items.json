@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+      "title": "OpenAI、「GPT-6.3 Astra」リリース　動画・音声を直接理解、同料金で6.2の約3倍使える",
+      "processedAt": "2026-12-12T18:40:29.978Z"
+    },
+    {
+      "url": "https://gigazine.net/news/20261212-openai-hardware-will-not-reveal-in-2026/",
+      "title": "OpenAIのサム・アルトマンCEOが開発中のAIデバイスについて発表時期を延期する方針を示唆",
+      "processedAt": "2026-12-12T18:40:29.978Z"
+    },
+    {
+      "url": "https://gigazine.net/news/20261212-anker-nano-universal-charger/",
+      "title": "3種類の主要プラグを搭載＆最大100Wの高出力に対応で海外でもコンパクトに複数の機器を同時充電できる「Anker Nano Universal Charger(4-in-1, 100W, Display)」レビュー",
+      "processedAt": "2026-12-12T18:40:29.978Z"
+    },
+    {
+      "url": "https://gigazine.net/news/20261212-claude-sabotages/",
+      "title": "タスクフレーミングはClaude Codeの動作を変えるのか？",
+      "processedAt": "2026-12-12T18:40:29.978Z"
+    },
+    {
+      "url": "https://gigazine.net/news/20261212-apple-iphone-duo-split-view/",
+      "title": "折りたたみ式iPhone「iPhone Duo」は画面の開き方に応じてUIがどう変化するのか？2画面マルチタスクや動画再生などを試してみた",
+      "processedAt": "2026-12-12T18:40:29.978Z"
+    },
+    {
       "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/",
       "title": "FANZA「成人向けAI画像生成サービス」開始　画風や色調も変更可能",
       "processedAt": "2026-12-11T19:55:42.057Z"
@@ -2474,31 +2499,6 @@
       "url": "https://atmarkit.itmedia.co.jp/ait/articles/2608/10/news043.html",
       "title": "「Apex人材が少ない」　Salesforce導入企業の約9割で「属人化」が課題に",
       "processedAt": "2026-08-10T05:03:35.640Z"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/news/article/2608/10/2000000481/",
-      "title": "避難所でAI使ってサービス開発「イマココナビ」　ニッチな生活情報も被災者主導で共有",
-      "processedAt": "2026-08-10T05:03:35.640Z"
-    },
-    {
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2608/10/news037.html",
-      "title": "「VIVANT」シーズン2ではAIが活躍？　個人的に気になったこと",
-      "processedAt": "2026-08-10T05:03:35.640Z"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/aiplus/article/2608/10/2000000475/",
-      "title": "テレ朝「映像全編AI生成」のCMを制作　「今後もAIを活用した制作に挑戦」",
-      "processedAt": "2026-08-10T05:03:35.640Z"
-    },
-    {
-      "url": "https://gigazine.net/news/20260810-groups-make-better-decisions-reason/",
-      "title": "「集団による意思決定」が個人の意思決定よりも優れたものになる理由とは？",
-      "processedAt": "2026-08-10T05:03:35.640Z"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/aiplus/article/2608/09/2000000465/",
-      "title": "「Claude Code」、AIが権限確認を代行する「auto mode」がデフォルトに　8月14日から",
-      "processedAt": "2026-08-09T04:43:59.605Z"
     }
   ]
 }
