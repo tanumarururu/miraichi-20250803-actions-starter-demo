@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news031.html",
+      "title": "Geminiの「Gem」が廃止へ　知っておきたい移行策と、業務部門を“社内FDE”に育てる方法【無料資料】",
+      "processedAt": "2026-12-14T19:48:31.947Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/14/news058.html",
+      "title": "アクセンチュアが「新たな経営リスク」と呼ぶ、AIエージェントの権限逸脱　どう統制する？",
+      "processedAt": "2026-12-14T19:48:31.947Z"
+    },
+    {
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news054.html",
+      "title": "AIが性能を確かめながらCADを修正",
+      "processedAt": "2026-12-14T19:48:31.947Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000004002/",
+      "title": "「Instagram」「Muse」などで障害か　不具合の報告相次ぐ",
+      "processedAt": "2026-12-14T19:48:31.947Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003998/",
+      "title": "PFNに不正アクセス、ソースコードや顧客情報漏えいか　法人向けAIクラウド「PFCP」停止",
+      "processedAt": "2026-12-14T19:48:31.947Z"
+    },
+    {
       "url": "https://www.publickey1.jp/blog/26/hashicorp_1.html",
       "title": "HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知を発表。ユーザーは念のため設定や監視の強化を",
       "processedAt": "2026-12-13T18:08:53.403Z"
@@ -2474,31 +2499,6 @@
       "url": "https://www.itmedia.co.jp/aiplus/article/2608/12/2000000504/",
       "title": "ChatGPTデスクトップアプリにLinux版　「お待たせ。MacBookはキャンセルしていいよ」",
       "processedAt": "2026-08-12T05:13:13.554Z"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/aiplus/article/2608/12/2000000503/",
-      "title": "NVIDIAが30Bのオープンモデル公開　「OpenClaw」など常時稼働エージェント向けに設計",
-      "processedAt": "2026-08-12T05:13:13.554Z"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/news/article/2608/12/2000000500/",
-      "title": "GeminiアプリのMAUが10億人を突破　Googleで14番目の大台到達製品に",
-      "processedAt": "2026-08-12T05:13:13.554Z"
-    },
-    {
-      "url": "https://gigazine.net/news/20260812-google-play-first-third-party-app-store/",
-      "title": "Google Play上でサードパーティ製アプリストアの配布が始まる、Epic Gamesの独占禁止法訴訟における裁判所命令で解禁",
-      "processedAt": "2026-08-12T05:13:13.554Z"
-    },
-    {
-      "url": "https://gigazine.net/news/20260812-psychopathic-tendencies-linked-microbes/",
-      "title": "サイコパス的な性格は体内の微生物と関連しているとの研究結果",
-      "processedAt": "2026-08-12T05:13:13.554Z"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/news/article/2608/11/2000000496/",
-      "title": "OpenAI、サイバー防御「Daybreak」を赤青2階層に　特化型「GPT-5.6-Cyber」投入",
-      "processedAt": "2026-08-11T04:47:42.138Z"
     }
   ]
 }
