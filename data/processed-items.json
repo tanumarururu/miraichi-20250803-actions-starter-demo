@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news032.html",
+      "title": "「AIエージェント」の自律行動、その責任は誰が持つ？　権限設計と管理のポイント【無料資料】",
+      "processedAt": "2026-12-17T10:14:58.897Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/17/news011.html",
+      "title": "AIエージェント開発の遅れ、原因は「構築の難しさ」じゃなかった　Anthropicが指摘する“真の元凶”",
+      "processedAt": "2026-12-17T10:14:58.897Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news096.html",
+      "title": "AIエージェントのID管理が「限界」に　大企業の3分の1がブロックチェーン導入へ【IDC予測】",
+      "processedAt": "2026-12-17T10:14:58.897Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004122/",
+      "title": "ChatGPTに「PayPayプラグイン」　会話に合わせてPayPayクーポン提案、ワンタップで獲得",
+      "processedAt": "2026-12-17T10:14:58.897Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004110/",
+      "title": "Adobe、PhotoshopとLightroomに生成AI機能を一括でオフにする設定を追加",
+      "processedAt": "2026-12-17T10:14:58.897Z"
+    },
+    {
       "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news026.html",
       "title": "AIガバナンスを整備している企業は4割止まり　Gartner調査で判明した「最大の障壁」",
       "processedAt": "2026-12-16T14:41:41.407Z"
@@ -2474,31 +2499,6 @@
       "url": "https://gigazine.net/news/20260815-kioxia-exceria-g3-4tb/",
       "title": "キオクシア製SSD「EXCERIA G3」の4TBモデルを使ってみたよレビュー、PCIe 5.0対応で読込10GB/s・書込9.6GB/sの高速SSD",
       "processedAt": "2026-08-16T04:06:33.487Z"
-    },
-    {
-      "url": "https://gigazine.net/news/20260815-insta360-mic-pro-appearance/",
-      "title": "E-Inkディスプレイ・3マイクアレイ・32bitフロート録音に対応した「Insta360 Mic Pro」外観レビュー",
-      "processedAt": "2026-08-15T04:02:26.559Z"
-    },
-    {
-      "url": "https://gigazine.net/news/20260815-mistery-of-telegram-dc/",
-      "title": "Telegramの5つあるデータセンターの謎",
-      "processedAt": "2026-08-15T04:02:26.559Z"
-    },
-    {
-      "url": "https://gigazine.net/news/20260815-deep-breathing-increase-risk-taking-behavior/",
-      "title": "深呼吸は人々を慎重にするのではなくむしろハイリスクな行動を増加させる可能性",
-      "processedAt": "2026-08-15T04:02:26.559Z"
-    },
-    {
-      "url": "https://gigazine.net/news/20260815-eshima-san-interview/",
-      "title": "マンガ「作らせて！絵島さん」作者にインタビューしてこだわりのポイントや会社員をしながらマンガを描く「二足のわらじ」を実現する方法について聞いてみた",
-      "processedAt": "2026-08-15T04:02:26.559Z"
-    },
-    {
-      "url": "https://note.com/kawaidesign/n/n73b66d1c82db",
-      "title": "【全記録】1日1,440回のAI巡回をPythonへ戻した",
-      "processedAt": "2026-08-15T04:02:26.559Z"
     }
   ]
 }
