@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004186/",
+      "title": "「GPT-6.3 Astra」がMicrosoft Copilotで利用可能に　従量課金で",
+      "processedAt": "2026-12-18T09:55:26.295Z"
+    },
+    {
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news052.html",
+      "title": "AIは相場を読み、賭け、稼げるのか？　ClaudeのMMORPG「EVE」試遊で分かったエージェントの限界",
+      "processedAt": "2026-12-18T09:55:26.295Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004177/",
+      "title": "「国産AI開発プロジェクト」初の成果、Noetra　LLM2種類を無償提供、非商用・国内組織限定で",
+      "processedAt": "2026-12-18T09:55:26.295Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004079/",
+      "title": "攻撃AIの前に「テトリス」配置→ハッキングそっちのけで熱中　AWS侵入実験で判明した“ゲームのおとり”の効き目",
+      "processedAt": "2026-12-18T09:55:26.295Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004175/",
+      "title": "Museと“ビデオ通話”できる「ボイスモード」日本で開始　「爽やかな自転車」など21種の声が選べる",
+      "processedAt": "2026-12-18T09:55:26.295Z"
+    },
+    {
       "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news032.html",
       "title": "「AIエージェント」の自律行動、その責任は誰が持つ？　権限設計と管理のポイント【無料資料】",
       "processedAt": "2026-12-17T10:14:58.897Z"
@@ -2474,31 +2499,6 @@
       "url": "https://gigazine.net/news/20260817-anthropic-claude-text-watermark/",
       "title": "「AIが生成した文章であることを示す電子透かし」についてAnthropicが公式解説",
       "processedAt": "2026-08-17T04:10:09.019Z"
-    },
-    {
-      "url": "https://gigazine.net/news/20260816-cyberpower-st425jp/",
-      "title": "格安かつコンパクトでUPS・雷サージ機能を有する「CyberPower ST425JP」レビュー",
-      "processedAt": "2026-08-16T04:06:33.487Z"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/news/article/2608/16/2000000555/",
-      "title": "「Claude」の“見えない透かし”、Anthropicが仕組みを説明　「完全な書き直しなら消える」",
-      "processedAt": "2026-08-16T04:06:33.487Z"
-    },
-    {
-      "url": "https://gigazine.net/news/20260816-tech-company-pay-data-center-cost/",
-      "title": "テクノロジー企業がデータセンターのエネルギーコストを負担しなければならないとする法案が進行中",
-      "processedAt": "2026-08-16T04:06:33.487Z"
-    },
-    {
-      "url": "https://gigazine.net/news/20260815-dbgate/",
-      "title": "無料でMySQL・PostgreSQL・SQL Server・MongoDB・SQLiteなどのデータベースを操作できる「DbGate」、ブラウザ経由だけでなくWindows・Linux・Macアプリもあり",
-      "processedAt": "2026-08-16T04:06:33.487Z"
-    },
-    {
-      "url": "https://gigazine.net/news/20260815-kioxia-exceria-g3-4tb/",
-      "title": "キオクシア製SSD「EXCERIA G3」の4TBモデルを使ってみたよレビュー、PCIe 5.0対応で読込10GB/s・書込9.6GB/sの高速SSD",
-      "processedAt": "2026-08-16T04:06:33.487Z"
     }
   ]
 }
