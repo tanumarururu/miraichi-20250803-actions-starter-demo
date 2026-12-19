@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
+      "title": "OpenAI、「GPT-Live-1.2」発表　見る、聞く、話すを同時に処理　「dot」との音声通話にも採用",
+      "processedAt": "2026-12-19T09:30:38.042Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004164/",
+      "title": "AI時代に必要なのは“スクショ力”だった　横スクロールもできる「FMV Mouse X」で見直すマウスの役割",
+      "processedAt": "2026-12-19T09:30:38.042Z"
+    },
+    {
+      "url": "https://gigazine.net/news/20261219-single-think-relationships-cost-money/",
+      "title": "独身の人は「恋愛にはお金がかかる」と考えているせいで独身のままでいるのかもしれない",
+      "processedAt": "2026-12-19T09:30:38.042Z"
+    },
+    {
+      "url": "https://gigazine.net/news/20261219-electron-tesla-valve/",
+      "title": "ニコラ・テスラが100年以上前に発明した「テスラバルブ」で電子の流れを制御することに成功、逆方向の電気抵抗は最大40倍に",
+      "processedAt": "2026-12-19T09:30:38.042Z"
+    },
+    {
+      "url": "https://gigazine.net/news/20261219-kagurabachi-anime-pv/",
+      "title": "アニメ『カグラバチ』PV第1弾＆キービジュアル公開、「復讐」の物語と美麗な剣戟描写のネオジャパニーズ刀アクション開幕",
+      "processedAt": "2026-12-19T09:30:38.042Z"
+    },
+    {
       "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004186/",
       "title": "「GPT-6.3 Astra」がMicrosoft Copilotで利用可能に　従量課金で",
       "processedAt": "2026-12-18T09:55:26.295Z"
@@ -2474,31 +2499,6 @@
       "url": "https://gigazine.net/news/20260818-apple-agrees-app-tracking-transparency-changes-germany/",
       "title": "Appleがアプリ内に表示されるパーソナライズ広告に関する通知のルールを変更",
       "processedAt": "2026-08-18T04:05:37.869Z"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/aiplus/article/2608/17/2000000441/",
-      "title": "なぜPFNは「国産AI」をゼロから開発するのか　担当者に聞く“自家製ならではの利点”",
-      "processedAt": "2026-08-17T04:10:09.019Z"
-    },
-    {
-      "url": "https://gigazine.net/news/20260817-jony-ive-designed-ferrari-luce-sells-40m-auction/",
-      "title": "iPhoneデザイナーのジョニー・アイブがデザインしたフェラーリ初の電気自動車「Ferrari Luce」の記念すべき1台目が63億円超という高額で落札される",
-      "processedAt": "2026-08-17T04:10:09.019Z"
-    },
-    {
-      "url": "https://gigazine.net/news/20260817-z-ai-glm-5-3/",
-      "title": "Z.aiがコーディング能力に優れたオープンウェイトAIモデル「GLM-5.3」リリース、前モデル比で50％の性能向上",
-      "processedAt": "2026-08-17T04:10:09.019Z"
-    },
-    {
-      "url": "https://gigazine.net/news/20260817-aesthetic-treatments-rejuvenation-evidence-different/",
-      "title": "レーザーやマイクロニードルを使った人気の美容医療は見た目の改善だけでなく本当に肌を「若返らせる」のか？",
-      "processedAt": "2026-08-17T04:10:09.019Z"
-    },
-    {
-      "url": "https://gigazine.net/news/20260817-anthropic-claude-text-watermark/",
-      "title": "「AIが生成した文章であることを示す電子透かし」についてAnthropicが公式解説",
-      "processedAt": "2026-08-17T04:10:09.019Z"
     }
   ]
 }
