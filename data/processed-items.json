@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "url": "https://gigazine.net/news/20261220-onlook/",
+      "title": "無料でオープンソースの視覚的UI設計ツール「Onlook」、AIエージェントと連携し実際のアプリをキャンバス上にリアルタイム表示して複数案を比較可能でローカルのフォントやアセットを使ったウェブサイト・ポスター制作にも対応",
+      "processedAt": "2026-12-20T09:38:04.144Z"
+    },
+    {
+      "url": "https://gigazine.net/news/20261220-apple-iphone-duo-benchmark/",
+      "title": "36万円超の折りたたみスマホ「iPhone Duo」の性能はiPhone 18 Proと互角なのか？処理性能・発熱・バッテリー持ちを検証してみた",
+      "processedAt": "2026-12-20T09:38:04.144Z"
+    },
+    {
+      "url": "https://gigazine.net/news/20261220-chainsaw-man-assassins-arc-trailer/",
+      "title": "TVアニメ『チェンソーマン 刺客篇』2027年夏放送で吉田ヒロフミやクァンシら登場の新PV公開",
+      "processedAt": "2026-12-20T09:38:04.144Z"
+    },
+    {
+      "url": "https://gigazine.net/news/20261220-driving-car-hidden-effect-heart/",
+      "title": "「車の運転」が心臓に与える隠れた影響とは？",
+      "processedAt": "2026-12-20T09:38:04.144Z"
+    },
+    {
+      "url": "https://gigazine.net/news/20261220-amazon-zipline-sign-agreement-drone-delivery/",
+      "title": "Amazonがドローン配送業者のZiplineと提携しAmazon Nowなどの配送サービスを強化",
+      "processedAt": "2026-12-20T09:38:04.144Z"
+    },
+    {
       "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
       "title": "OpenAI、「GPT-Live-1.2」発表　見る、聞く、話すを同時に処理　「dot」との音声通話にも採用",
       "processedAt": "2026-12-19T09:30:38.042Z"
@@ -2474,31 +2499,6 @@
       "url": "https://www.itmedia.co.jp/enterprise/articles/2608/17/news086.html",
       "title": "人材育成を邪魔する、「忙しすぎる現場」以外の要因は？　ガートナーが指摘",
       "processedAt": "2026-08-19T04:08:07.497Z"
-    },
-    {
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2608/18/news015.html",
-      "title": "AIエージェントでCADやCAMを連携、製造プロセス自動化へ",
-      "processedAt": "2026-08-18T04:05:37.869Z"
-    },
-    {
-      "url": "https://gigazine.net/news/20260818-google-buy-bankrupt-airline/",
-      "title": "Googleが倒産したスピリット航空のメール1億件・Teamsチャット5億件を約16億円で購入へ、AIモデルの学習などに利用",
-      "processedAt": "2026-08-18T04:05:37.869Z"
-    },
-    {
-      "url": "https://gigazine.net/news/20260818-uber-eats-zipline-drone/",
-      "title": "ついにUber Eatsがドローン配送開始、全米展開を目指し2029年には1日100万件の配送を達成する計画",
-      "processedAt": "2026-08-18T04:05:37.869Z"
-    },
-    {
-      "url": "https://gigazine.net/news/20260818-unprecedented-number-apple-users-received-spyware-alert/",
-      "title": "Appleからスパイウェア攻撃に関する「脅威の通知」を受け取ったAppleユーザーの数が「前例のない数に達した」という報告",
-      "processedAt": "2026-08-18T04:05:37.869Z"
-    },
-    {
-      "url": "https://gigazine.net/news/20260818-apple-agrees-app-tracking-transparency-changes-germany/",
-      "title": "Appleがアプリ内に表示されるパーソナライズ広告に関する通知のルールを変更",
-      "processedAt": "2026-08-18T04:05:37.869Z"
     }
   ]
 }
