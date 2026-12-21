@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news029.html",
+      "title": "レオパレス21など不動産32社のAI活用事例集　「使ったツール」「効果の測定条件」も分かる",
+      "processedAt": "2026-12-21T10:58:39.915Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/21/news063.html",
+      "title": "日本IBM社長が語る、AI時代の「ITコスト」 ベンダーが狙う“新たな顧客”はどう変わる？",
+      "processedAt": "2026-12-21T10:58:39.915Z"
+    },
+    {
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news025.html",
+      "title": "AIの“PoC止まり”を招く「回答根拠が分からない」「導入効果が読めない」を解消するサービス",
+      "processedAt": "2026-12-21T10:58:39.915Z"
+    },
+    {
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news026.html",
+      "title": "AIトークンを浪費しない「常時稼働」とは？　無期限、無監視で動くエージェントを支える5つの基本構成要素",
+      "processedAt": "2026-12-21T10:58:39.915Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004221/",
+      "title": "AI文字起こし「Notta」一時サービス停止　「外部からの攻撃を検知」　再開見通し立たず",
+      "processedAt": "2026-12-21T10:58:39.915Z"
+    },
+    {
       "url": "https://gigazine.net/news/20261220-onlook/",
       "title": "無料でオープンソースの視覚的UI設計ツール「Onlook」、AIエージェントと連携し実際のアプリをキャンバス上にリアルタイム表示して複数案を比較可能でローカルのフォントやアセットを使ったウェブサイト・ポスター制作にも対応",
       "processedAt": "2026-12-20T09:38:04.144Z"
@@ -2474,31 +2499,6 @@
       "url": "https://monoist.itmedia.co.jp/mn/articles/2608/20/news021.html",
       "title": "PTC、「Onshape」でMCP連携　自然言語でカスタムCAD機能の作成が可能に",
       "processedAt": "2026-08-20T04:05:49.933Z"
-    },
-    {
-      "url": "https://gigazine.net/news/20260820-cloudflare-remote-spectre/",
-      "title": "CloudflareがリモートSpectre攻撃に成功、Workersから機密情報を最大12bit/秒で読み出す",
-      "processedAt": "2026-08-20T04:05:49.933Z"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/aiplus/article/2608/19/2000000615/",
-      "title": "「うちの会社にAIなんて」――謙遜する中小企業に眠る伸びしろ　OpenAIがパートナー網拡充、新規3社が語る",
-      "processedAt": "2026-08-19T04:08:07.497Z"
-    },
-    {
-      "url": "https://kn.itmedia.co.jp/kn/articles/2607/14/news012.html",
-      "title": "なぜNTTは「小型LLM」にこだわるのか　国産AI「tsuzumi 2」に込めた狙い",
-      "processedAt": "2026-08-19T04:08:07.497Z"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/aiplus/article/2608/19/2000000611/",
-      "title": "Claude Codeの週次制限枠「50％増」、8月31日まで延長　「恒久化したいものの……」",
-      "processedAt": "2026-08-19T04:08:07.497Z"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2608/17/news086.html",
-      "title": "人材育成を邪魔する、「忙しすぎる現場」以外の要因は？　ガートナーが指摘",
-      "processedAt": "2026-08-19T04:08:07.497Z"
     }
   ]
 }
