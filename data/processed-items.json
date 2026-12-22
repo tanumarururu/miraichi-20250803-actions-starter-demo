@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004292/",
+      "title": "AI「Muse」からメルカリに出品できる　専用コネクタ追加",
+      "processedAt": "2026-12-22T10:35:51.857Z"
+    },
+    {
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news043.html",
+      "title": "「Claude Codeを使いこなす社内FDE」を育てるには？　具体策をまとめた無料資料",
+      "processedAt": "2026-12-22T10:35:51.857Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004000/",
+      "title": "AI導入でシステム稼働1年前倒し、コスト約6割減──実録・米保険ブローカー大手Marshの開発プロセス刷新　チームの規模も半分に",
+      "processedAt": "2026-12-22T10:35:51.857Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004032/",
+      "title": "「全エンジニアにDGX Spark配布」から1年……費用対効果は？　数千万投資の不動産テック企業に聞いた",
+      "processedAt": "2026-12-22T10:35:51.857Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004276/",
+      "title": "年末年始は「Claude」の利用枠が2倍に　「Opus 5.6を楽しんで」　有料ユーザー向け",
+      "processedAt": "2026-12-22T10:35:51.857Z"
+    },
+    {
       "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news029.html",
       "title": "レオパレス21など不動産32社のAI活用事例集　「使ったツール」「効果の測定条件」も分かる",
       "processedAt": "2026-12-21T10:58:39.915Z"
@@ -2474,31 +2499,6 @@
       "url": "https://www.itmedia.co.jp/news/article/2608/21/2000000669/",
       "title": "macOS版ChatGPT、Appleの「メッセージ」と連携　会話検索や下書き、送信に対応",
       "processedAt": "2026-08-21T04:09:33.053Z"
-    },
-    {
-      "url": "https://gigazine.net/news/20260821-flux-video-upscale/",
-      "title": "最大4Kまで動画を高解像度化できるアップスケーラー「FLUX Video Upscale」が登場",
-      "processedAt": "2026-08-21T04:09:33.053Z"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/aiplus/article/2608/20/2000000641/",
-      "title": "「AIで生産性向上」日本の従業員は57％、世界平均は81％　仕事の満足度でも大差──アクセンチュア調査",
-      "processedAt": "2026-08-20T04:05:49.933Z"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/news/article/2608/20/2000000639/",
-      "title": "Stripe、AIモデルゲートウェイのOpenRouter買収　400以上のAIモデルを束ねる中立基盤は維持",
-      "processedAt": "2026-08-20T04:05:49.933Z"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/aiplus/article/2608/20/2000000638/",
-      "title": "OpenAI、ZDRを維持したまま悪用検知へ　ログ保持を求めるAnthropicに対抗",
-      "processedAt": "2026-08-20T04:05:49.933Z"
-    },
-    {
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2608/20/news021.html",
-      "title": "PTC、「Onshape」でMCP連携　自然言語でカスタムCAD機能の作成が可能に",
-      "processedAt": "2026-08-20T04:05:49.933Z"
     }
   ]
 }
