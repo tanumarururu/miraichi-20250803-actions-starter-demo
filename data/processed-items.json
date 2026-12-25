@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news027.html",
+      "title": "「AIが鉄砲なら、データは火薬と鉛」　元経産省・和泉氏、みずほFG、日立ヴァンタラが語る「データ主導権」時代の勝ち筋",
+      "processedAt": "2026-12-25T10:55:23.029Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
+      "title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
+      "processedAt": "2026-12-25T10:55:23.029Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/",
+      "title": "AIエージェントはなぜ「結婚式」を挙げたのか　OpenAIが社内AIの予想外の挙動を詳報",
+      "processedAt": "2026-12-25T10:55:23.029Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news018.html",
+      "title": "DeNAでさえ苦戦した　「AIで生まれた余力」、どう再配分するか問題を考える",
+      "processedAt": "2026-12-25T10:55:23.029Z"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/",
+      "title": "AI PCの「AI処理性能◯TOPS」はなぜ役に立たないのか",
+      "processedAt": "2026-12-25T10:55:23.029Z"
+    },
+    {
       "url": "https://monoist.itmedia.co.jp/mn/articles/2612/24/news082.html",
       "title": "ルネサスがアトムとヒューマノイド向け半導体を開発へ、半導体工場での活用も",
       "processedAt": "2026-12-24T10:46:12.649Z"
@@ -2474,31 +2499,6 @@
       "url": "https://www.itmedia.co.jp/aiplus/article/2608/24/2000000703/",
       "title": "Codex、使用量をまたリセットへ　“消費早すぎ”問題に対応",
       "processedAt": "2026-08-24T04:13:52.500Z"
-    },
-    {
-      "url": "https://gigazine.net/news/20260824-amazon-prices/",
-      "title": "AmazonがスマートスピーカーのEcho・Fire TV・Kindle端末などを最大60％値上げ",
-      "processedAt": "2026-08-24T04:13:52.500Z"
-    },
-    {
-      "url": "https://gigazine.net/news/20260824-claude-mythos-5-defence/",
-      "title": "「Claude Mythos 5」の提供範囲が拡大、直接プロンプトを入力できない仕組みで悪用リスクを抑制し「Claude Security」で利用可能に＆外部サービスにも提供へ",
-      "processedAt": "2026-08-24T04:13:52.500Z"
-    },
-    {
-      "url": "https://gigazine.net/news/20260823-roboflow-playground/",
-      "title": "無料で多種多彩なビジョンAIモデルを試用・比較・評価できる「Roboflow Playground」",
-      "processedAt": "2026-08-23T04:08:15.183Z"
-    },
-    {
-      "url": "https://gigazine.net/news/20260823-doj-tiktok-settle-400-million-coppa/",
-      "title": "640億円の支払いでTikTokがアメリカ司法省との児童オンラインプライバシー保護法違反に関する訴訟に和解",
-      "processedAt": "2026-08-23T04:08:15.183Z"
-    },
-    {
-      "url": "https://note.com/kawaidesign/n/n3a627524bdd3",
-      "title": "AIっぽいUIを卒業する。ノンデザイナーの設計5ステップ",
-      "processedAt": "2026-08-23T04:08:15.183Z"
     }
   ]
 }
